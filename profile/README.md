@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="banner-dark.png">
-    <img src="banner-light.png" width="720" alt="Open App Studio. Free, open and private apps for iPhone, iPad and Mac.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Open-App-Studio/.github/main/profile/banner-dark.png">
+    <img src="https://raw.githubusercontent.com/Open-App-Studio/.github/main/profile/banner-light.png" width="720" alt="Open App Studio. Free, open and private apps for iPhone, iPad and Mac.">
   </picture>
 </p>
 
